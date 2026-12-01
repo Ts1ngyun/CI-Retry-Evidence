@@ -1,0 +1,29 @@
+name: Verify CI Retry Evidence
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify integrity, finite witnesses and empirical aggregates
+        run: python3 scripts/verify.py
+      - name: Recheck the fixed-width integer regression
+        run: |
+          python3 -m venv "$RUNNER_TEMP/phase2-env"
+          "$RUNNER_TEMP/phase2-env/bin/pip" install --only-binary=:all: numpy==2.3.5
+          "$RUNNER_TEMP/phase2-env/bin/python" submission/core/check_inputs.py
+      - name: Compile the row-indexed upper bound and print its axiom closure
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 3 --output "$RUNNER_TEMP/lean.tar.zst" \
+            https://github.com/leanprover/lean4/releases/download/v4.19.0/lean-4.19.0-linux.tar.zst
+          tar --zstd --extract --file "$RUNNER_TEMP/lean.tar.zst" --directory "$RUNNER_TEMP"
+          binary="$RUNNER_TEMP/lean-4.19.0-linux/bin/lean"
+          test "$("$binary" --githash)" = "6caaee842e9495688c1567e78c0e68dbb96942aa"
+          "$binary" methods/CrossingModel.lean

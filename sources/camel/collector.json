@@ -1,0 +1,6 @@
+{
+  "path": ".github/actions/incremental-build/collect-flakes.py",
+  "revision": "99d1fbdc409a4265c151600302845e5b46e06322",
+  "url": "https://github.com/apache/camel/blob/99d1fbdc409a4265c151600302845e5b46e06322/.github/actions/incremental-build/collect-flakes.py",
+  "sha256": "c312ca72e8a7d6a94e4232660fb5f5a8eb6561c037cbdef9bb95eaee28fddaa8"
+}

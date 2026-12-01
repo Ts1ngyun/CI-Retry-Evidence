@@ -1,0 +1,602 @@
+{
+  "233629": {
+    "xml": {
+      "raw": 95979,
+      "gzip": 11299
+    },
+    "rich": {
+      "raw": 602943,
+      "gzip": 33736
+    },
+    "selection_table": {
+      "raw": 1267,
+      "gzip": 381
+    },
+    "terminal": {
+      "raw": 0,
+      "gzip": 0
+    },
+    "presence": {
+      "raw": 107,
+      "gzip": 111
+    },
+    "count": {
+      "raw": 107,
+      "gzip": 111
+    },
+    "indices": {
+      "raw": 110,
+      "gzip": 113
+    }
+  },
+  "233795": {
+    "xml": {
+      "raw": 87152,
+      "gzip": 10359
+    },
+    "rich": {
+      "raw": 586234,
+      "gzip": 32755
+    },
+    "selection_table": {
+      "raw": 1249,
+      "gzip": 386
+    },
+    "terminal": {
+      "raw": 0,
+      "gzip": 0
+    },
+    "presence": {
+      "raw": 107,
+      "gzip": 112
+    },
+    "count": {
+      "raw": 107,
+      "gzip": 110
+    },
+    "indices": {
+      "raw": 115,
+      "gzip": 117
+    }
+  },
+  "233963": {
+    "xml": {
+      "raw": 86233,
+      "gzip": 9884
+    },
+    "rich": {
+      "raw": 572809,
+      "gzip": 30899
+    },
+    "selection_table": {
+      "raw": 1281,
+      "gzip": 406
+    },
+    "terminal": {
+      "raw": 0,
+      "gzip": 0
+    },
+    "presence": {
+      "raw": 107,
+      "gzip": 110
+    },
+    "count": {
+      "raw": 107,
+      "gzip": 110
+    },
+    "indices": {
+      "raw": 108,
+      "gzip": 113
+    }
+  },
+  "233969": {
+    "xml": {
+      "raw": 86233,
+      "gzip": 9885
+    },
+    "rich": {
+      "raw": 572805,
+      "gzip": 30889
+    },
+    "selection_table": {
+      "raw": 1269,
+      "gzip": 398
+    },
+    "terminal": {
+      "raw": 0,
+      "gzip": 0
+    },
+    "presence": {
+      "raw": 107,
+      "gzip": 109
+    },
+    "count": {
+      "raw": 107,
+      "gzip": 109
+    },
+    "indices": {
+      "raw": 108,
+      "gzip": 112
+    }
+  },
+  "233983": {
+    "xml": {
+      "raw": 86634,
+      "gzip": 10092
+    },
+    "rich": {
+      "raw": 583838,
+      "gzip": 32010
+    },
+    "selection_table": {
+      "raw": 1280,
+      "gzip": 398
+    },
+    "terminal": {
+      "raw": 0,
+      "gzip": 0
+    },
+    "presence": {
+      "raw": 107,
+      "gzip": 111
+    },
+    "count": {
+      "raw": 107,
+      "gzip": 111
+    },
+    "indices": {
+      "raw": 110,
+      "gzip": 114
+    }
+  },
+  "234083": {
+    "xml": {
+      "raw": 89208,
+      "gzip": 10622
+    },
+    "rich": {
+      "raw": 578795,
+      "gzip": 31734
+    },
+    "selection_table": {
+      "raw": 1276,
+      "gzip": 401
+    },
+    "terminal": {
+      "raw": 0,
+      "gzip": 0
+    },
+    "presence": {
+      "raw": 107,
+      "gzip": 109
+    },
+    "count": {
+      "raw": 107,
+      "gzip": 109
+    },
+    "indices": {
+      "raw": 108,
+      "gzip": 112
+    }
+  },
+  "234240": {
+    "xml": {
+      "raw": 87449,
+      "gzip": 10455
+    },
+    "rich": {
+      "raw": 593594,
+      "gzip": 33252
+    },
+    "selection_table": {
+      "raw": 1275,
+      "gzip": 405
+    },
+    "terminal": {
+      "raw": 0,
+      "gzip": 0
+    },
+    "presence": {
+      "raw": 107,
+      "gzip": 111
+    },
+    "count": {
+      "raw": 107,
+      "gzip": 110
+    },
+    "indices": {
+      "raw": 114,
+      "gzip": 116
+    }
+  },
+  "234321": {
+    "xml": {
+      "raw": 86218,
+      "gzip": 9821
+    },
+    "rich": {
+      "raw": 572788,
+      "gzip": 30846
+    },
+    "selection_table": {
+      "raw": 1260,
+      "gzip": 403
+    },
+    "terminal": {
+      "raw": 0,
+      "gzip": 0
+    },
+    "presence": {
+      "raw": 107,
+      "gzip": 109
+    },
+    "count": {
+      "raw": 107,
+      "gzip": 109
+    },
+    "indices": {
+      "raw": 108,
+      "gzip": 112
+    }
+  },
+  "234437": {
+    "xml": {
+      "raw": 154858,
+      "gzip": 15035
+    },
+    "rich": {
+      "raw": 691627,
+      "gzip": 36907
+    },
+    "selection_table": {
+      "raw": 1274,
+      "gzip": 403
+    },
+    "terminal": {
+      "raw": 0,
+      "gzip": 0
+    },
+    "presence": {
+      "raw": 107,
+      "gzip": 110
+    },
+    "count": {
+      "raw": 107,
+      "gzip": 110
+    },
+    "indices": {
+      "raw": 108,
+      "gzip": 112
+    }
+  },
+  "235284": {
+    "xml": {
+      "raw": 87066,
+      "gzip": 10077
+    },
+    "rich": {
+      "raw": 574875,
+      "gzip": 31232
+    },
+    "selection_table": {
+      "raw": 1280,
+      "gzip": 413
+    },
+    "terminal": {
+      "raw": 0,
+      "gzip": 0
+    },
+    "presence": {
+      "raw": 107,
+      "gzip": 111
+    },
+    "count": {
+      "raw": 107,
+      "gzip": 111
+    },
+    "indices": {
+      "raw": 108,
+      "gzip": 114
+    }
+  },
+  "235319": {
+    "xml": {
+      "raw": 87076,
+      "gzip": 10131
+    },
+    "rich": {
+      "raw": 574888,
+      "gzip": 31276
+    },
+    "selection_table": {
+      "raw": 1301,
+      "gzip": 427
+    },
+    "terminal": {
+      "raw": 0,
+      "gzip": 0
+    },
+    "presence": {
+      "raw": 107,
+      "gzip": 110
+    },
+    "count": {
+      "raw": 107,
+      "gzip": 110
+    },
+    "indices": {
+      "raw": 108,
+      "gzip": 113
+    }
+  },
+  "235339": {
+    "xml": {
+      "raw": 87863,
+      "gzip": 10437
+    },
+    "rich": {
+      "raw": 589023,
+      "gzip": 32865
+    },
+    "selection_table": {
+      "raw": 1272,
+      "gzip": 417
+    },
+    "terminal": {
+      "raw": 0,
+      "gzip": 0
+    },
+    "presence": {
+      "raw": 107,
+      "gzip": 111
+    },
+    "count": {
+      "raw": 107,
+      "gzip": 111
+    },
+    "indices": {
+      "raw": 115,
+      "gzip": 117
+    }
+  },
+  "235499": {
+    "xml": {
+      "raw": 86525,
+      "gzip": 9887
+    },
+    "rich": {
+      "raw": 574315,
+      "gzip": 30963
+    },
+    "selection_table": {
+      "raw": 1279,
+      "gzip": 418
+    },
+    "terminal": {
+      "raw": 0,
+      "gzip": 0
+    },
+    "presence": {
+      "raw": 107,
+      "gzip": 110
+    },
+    "count": {
+      "raw": 107,
+      "gzip": 110
+    },
+    "indices": {
+      "raw": 108,
+      "gzip": 113
+    }
+  },
+  "236050": {
+    "xml": {
+      "raw": 98982,
+      "gzip": 11889
+    },
+    "rich": {
+      "raw": 604955,
+      "gzip": 33902
+    },
+    "selection_table": {
+      "raw": 1280,
+      "gzip": 413
+    },
+    "terminal": {
+      "raw": 0,
+      "gzip": 0
+    },
+    "presence": {
+      "raw": 107,
+      "gzip": 110
+    },
+    "count": {
+      "raw": 107,
+      "gzip": 110
+    },
+    "indices": {
+      "raw": 111,
+      "gzip": 114
+    }
+  },
+  "236528": {
+    "xml": {
+      "raw": 88138,
+      "gzip": 10571
+    },
+    "rich": {
+      "raw": 575975,
+      "gzip": 31727
+    },
+    "selection_table": {
+      "raw": 1283,
+      "gzip": 409
+    },
+    "terminal": {
+      "raw": 0,
+      "gzip": 0
+    },
+    "presence": {
+      "raw": 107,
+      "gzip": 111
+    },
+    "count": {
+      "raw": 107,
+      "gzip": 111
+    },
+    "indices": {
+      "raw": 108,
+      "gzip": 113
+    }
+  },
+  "236609": {
+    "xml": {
+      "raw": 87328,
+      "gzip": 10267
+    },
+    "rich": {
+      "raw": 575142,
+      "gzip": 31380
+    },
+    "selection_table": {
+      "raw": 1284,
+      "gzip": 420
+    },
+    "terminal": {
+      "raw": 0,
+      "gzip": 0
+    },
+    "presence": {
+      "raw": 107,
+      "gzip": 110
+    },
+    "count": {
+      "raw": 107,
+      "gzip": 110
+    },
+    "indices": {
+      "raw": 108,
+      "gzip": 113
+    }
+  },
+  "236660": {
+    "xml": {
+      "raw": 96550,
+      "gzip": 12173
+    },
+    "rich": {
+      "raw": 587775,
+      "gzip": 33357
+    },
+    "selection_table": {
+      "raw": 1297,
+      "gzip": 421
+    },
+    "terminal": {
+      "raw": 0,
+      "gzip": 0
+    },
+    "presence": {
+      "raw": 107,
+      "gzip": 109
+    },
+    "count": {
+      "raw": 107,
+      "gzip": 109
+    },
+    "indices": {
+      "raw": 108,
+      "gzip": 112
+    }
+  },
+  "236674": {
+    "xml": {
+      "raw": 90150,
+      "gzip": 11256
+    },
+    "rich": {
+      "raw": 578030,
+      "gzip": 32407
+    },
+    "selection_table": {
+      "raw": 1288,
+      "gzip": 416
+    },
+    "terminal": {
+      "raw": 0,
+      "gzip": 0
+    },
+    "presence": {
+      "raw": 107,
+      "gzip": 110
+    },
+    "count": {
+      "raw": 107,
+      "gzip": 110
+    },
+    "indices": {
+      "raw": 108,
+      "gzip": 113
+    }
+  },
+  "236752": {
+    "xml": {
+      "raw": 91196,
+      "gzip": 11774
+    },
+    "rich": {
+      "raw": 601493,
+      "gzip": 34971
+    },
+    "selection_table": {
+      "raw": 1281,
+      "gzip": 426
+    },
+    "terminal": {
+      "raw": 0,
+      "gzip": 0
+    },
+    "presence": {
+      "raw": 107,
+      "gzip": 112
+    },
+    "count": {
+      "raw": 107,
+      "gzip": 110
+    },
+    "indices": {
+      "raw": 114,
+      "gzip": 116
+    }
+  },
+  "236916": {
+    "xml": {
+      "raw": 89484,
+      "gzip": 10340
+    },
+    "rich": {
+      "raw": 592291,
+      "gzip": 32113
+    },
+    "selection_table": {
+      "raw": 1319,
+      "gzip": 426
+    },
+    "terminal": {
+      "raw": 0,
+      "gzip": 0
+    },
+    "presence": {
+      "raw": 107,
+      "gzip": 110
+    },
+    "count": {
+      "raw": 107,
+      "gzip": 110
+    },
+    "indices": {
+      "raw": 108,
+      "gzip": 112
+    }
+  }
+}

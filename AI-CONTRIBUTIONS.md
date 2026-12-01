@@ -1,0 +1,5 @@
+# Contributions and review status
+
+The human project lead chose the question, set the evidence requirements, commissioned independent scrutiny and authorized this public research artifact. There is no record here of the lead personally proving the theorem, running each experiment, or accepting responsibility as a journal corresponding author. Individual names and academic authorship declarations await the actual contributors.
+
+OpenAI Codex was used for literature work, protocol design, implementation, data acquisition, experiments, interpretation, proofs, internal review, revision and preparation of the archive. Six first-round reviewer contexts were started without the author's chat history, then additional fresh contexts checked corrections. They share a model provider, machine and research materials. Several reviewers produced supplementary analyses. This is internal AI scrutiny. There has been no external human peer review, journal submission or SCIE publication for this study. The project name in the citation identifies the artifact.

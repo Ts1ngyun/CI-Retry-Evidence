@@ -1,0 +1,170 @@
+[
+  {
+    "day": "2024-08-01",
+    "source_rg_rows": 1048576,
+    "contained_rows": 805639,
+    "pipeline_ids_all": [
+      1397800957,
+      1397796265,
+      1397795710
+    ],
+    "pipeline_ids_complete": [
+      1397800957,
+      1397796265
+    ],
+    "sha512_projection": "9824e86f78aae229df97fa9365377c1e64f490421e9cc44ec5440f94412f974f2fcd83c90ae2a68c7e45233bdf10fc01630e3928bf049dd686046a15686c4da2"
+  },
+  {
+    "day": "2024-08-02",
+    "source_rg_rows": 1048576,
+    "contained_rows": 539644,
+    "pipeline_ids_all": [
+      1399203511,
+      1399200788,
+      1399189513,
+      1399185387,
+      1399185248,
+      1399183283,
+      1399182920
+    ],
+    "pipeline_ids_complete": [
+      1399203511,
+      1399200788,
+      1399189513,
+      1399185387,
+      1399185248,
+      1399183283
+    ],
+    "sha512_projection": "21f1a96d9402e9796cbd40c70958b53cb9fa47d566ec939e7e52883efbdd23532fdada50c2cc3342ef7aeae27bbd4029419c507dfb4560603fbc2ac14d8370e6"
+  },
+  {
+    "day": "2024-08-03",
+    "source_rg_rows": 1048576,
+    "contained_rows": 808944,
+    "pipeline_ids_all": [
+      1399830915,
+      1399830377,
+      1399825832
+    ],
+    "pipeline_ids_complete": [
+      1399830915,
+      1399830377
+    ],
+    "sha512_projection": "68372c43e9aac9a83157b7f9a2623cd1653ae17f45d82fe2a09d1c29ea7c0d1a6daf2727b93b33ecf670252a79f5f0ed61f923c9e580dac7a9f54ce6778c26f1"
+  },
+  {
+    "day": "2024-08-04",
+    "source_rg_rows": 1048576,
+    "contained_rows": 269339,
+    "pipeline_ids_all": [
+      1400386800,
+      1400385553
+    ],
+    "pipeline_ids_complete": [
+      1400386800
+    ],
+    "sha512_projection": "1169be533227baf080ce4b2bd8d8b6059e53a3017d7b9f4b610147b77a592234b74bbc3f69fdefca86cb821cd864d6168a52199e7606e39a98fe909d9c369749"
+  },
+  {
+    "day": "2024-08-05",
+    "source_rg_rows": 1048576,
+    "contained_rows": 808561,
+    "pipeline_ids_all": [
+      1401838419,
+      1401837093,
+      1401836547,
+      1401830486
+    ],
+    "pipeline_ids_complete": [
+      1401838419,
+      1401837093,
+      1401836547
+    ],
+    "sha512_projection": "801756a51a65c0f0e06a366fb3a05ea7746980ba5a01981b1c2ead21690e8278c9e6afba8d80adbaafd2edf9c7c234dfcf434518b8dbaffa69f0a4fec4194ec4"
+  },
+  {
+    "day": "2024-08-06",
+    "source_rg_rows": 1048576,
+    "contained_rows": 540839,
+    "pipeline_ids_all": [
+      1403409570,
+      1403404079,
+      1403403620,
+      1403403335
+    ],
+    "pipeline_ids_complete": [
+      1403409570,
+      1403404079,
+      1403403620
+    ],
+    "sha512_projection": "43de655051b525de564a05bbe16c1376154330aff5c5931d0671763507f9d3fc19bb5217af40fa85a655b2e6a10bde0567adf2576387643f9d0c9ab08f960a0e"
+  },
+  {
+    "day": "2024-08-07",
+    "source_rg_rows": 1048576,
+    "contained_rows": 811998,
+    "pipeline_ids_all": [
+      1404973272,
+      1404973127,
+      1404970900,
+      1404969072,
+      1404967793,
+      1404965797,
+      1404964094
+    ],
+    "pipeline_ids_complete": [
+      1404973272,
+      1404973127,
+      1404970900,
+      1404969072,
+      1404967793,
+      1404965797
+    ],
+    "sha512_projection": "30541a960baa22f525e69ada5514083d7e862bf986a04c4f78bdc6c60ce985cc2ae68d88ba48a3a7c00790591e5b82fd5cf12fd0fed175a065b4e65f57159c30"
+  },
+  {
+    "day": "2024-08-08",
+    "source_rg_rows": 1048576,
+    "contained_rows": 550827,
+    "pipeline_ids_all": [
+      1406537255,
+      1406537007,
+      1406533586
+    ],
+    "pipeline_ids_complete": [
+      1406537255,
+      1406537007
+    ],
+    "sha512_projection": "445c02a7646f46fa34ae7e7c9b9f3f3cf364e15b64ef7643e1f3c0db54613c9ea3ee2d23c69d67bc7dd0921013886732ccbe978a6774ebcbb4c9dcdd468116a6"
+  },
+  {
+    "day": "2024-08-09",
+    "source_rg_rows": 1048576,
+    "contained_rows": 824588,
+    "pipeline_ids_all": [
+      1407931146,
+      1407927596,
+      1407925940,
+      1407925153
+    ],
+    "pipeline_ids_complete": [
+      1407931146,
+      1407927596,
+      1407925940
+    ],
+    "sha512_projection": "d933afefb69379789608acdd3707ba4fd5198ccf51cf00607a33537d8a3075218a6e790ccd9b86625bb3f83929705b671143a6f3cf15618225c71102f49f84af"
+  },
+  {
+    "day": "2024-08-10",
+    "source_rg_rows": 1048576,
+    "contained_rows": 811906,
+    "pipeline_ids_all": [
+      1408519231,
+      1408513372
+    ],
+    "pipeline_ids_complete": [
+      1408519231
+    ],
+    "sha512_projection": "1a1616c4f162aab7b7de3e9e89c8309297ec9e29bad4a88ebed8c0299f41dc2dbd35e292b7fd3868ff3c64c1c94b802b1ff5ecee9703ddf4be3ce2e084775d5a"
+  }
+]

@@ -1,0 +1,9 @@
+window,scored_offers,seen_prior_in_window,distinct_history_keys,repeated_on_scored_dates,distinct_scored_commits,recurring_commits_on_scored_dates
+cqse-teamscale@2024-02-01,581380,581191,1354,1303,476,7
+microsoft-playwright@2024-08-01,1741908,1741656,21908,21868,80,0
+cqse-teamscale@2024-03-10,663358,663298,1351,1283,522,14
+microsoft-playwright@2024-09-10,3311902,3311088,24882,24814,148,0
+gitlab-org-gitlab@2024-08-01,5426471,4859597,826212,811466,21,0
+ts-gap@2024-02-12,2486137,2485856,1369,1366,1983,41
+late@2024-03-24,446818,446699,1361,1286,348,5
+pw-gap@2024-08-12,5607324,5603309,25010,24753,257,0

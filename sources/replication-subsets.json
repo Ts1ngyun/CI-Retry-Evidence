@@ -1,0 +1,14 @@
+{
+  "tum": {
+    "daily.csv": "05a0a0098eeb4b9635dee1337a877f9c96ba991f08449ade0be3488066785d31",
+    "results.csv": "8d548c189616ddf9824b2942df8d0a58426c4d90d2a482395c1c956441d32d76",
+    "profile.csv": "47775eb4850d245c33556340ad3f9212f940101cd17d58f58e4baa296a8c1fee",
+    "policy_hits.csv": "22c94eb9415f91569da03e3186be63c01659e1ec66886df0993a340c2fbfa2ae"
+  },
+  "gitlab": {
+    "daily.csv": "348598785ecc566b0e20d3185cb383af85e4e97aa8a7809908e54ec7599a0001",
+    "results.csv": "6737825055d5831ccff3bf31ad4a2704d32519132e4de50f84cf0601bc7e4247",
+    "profile.csv": "5edb9dcec093e68cd3e1cc341a966b5c2eb0c3aa8c6a75c3283c443a2bf64b98",
+    "policy_hits.csv": "a0f2c94ea14b53b431489afee77321556c87d050ed5b16fa282b2529bf435424"
+  }
+}

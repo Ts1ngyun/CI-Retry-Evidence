@@ -1,0 +1,15 @@
+{
+  "formal/data-study/profile.csv": "19575dc1012edc0f4d6b10971e07a9b65c718fee60fa14867f944ed249df3344",
+  "formal/data-study/daily.csv": "294775835f1dd24aa83cf071a59515a2a1422369215ddbfd9f4f6c4932b17c96",
+  "formal/data-study/policy_hits.csv": "8c3d44a36be04f6b0974dfc71da6dd8e58873451a0f6ef690dc730ee2c9b0e7e",
+  "formal/data-study/results.csv": "f20f7429249291b5b90ca36381037e75d3bdf35494190389f7b28a4260df58c2",
+  "formal/data-study/replication/profile.csv": "9fd0ea278e5d9cfbe2ef48b0353747291caa526042c8ebad14f36f8921d302ed",
+  "formal/data-study/replication/daily.csv": "86629c458be42e305b121e88d1233aec126616a7d12eec2ef437eba839a7899a",
+  "formal/data-study/replication/policy_hits.csv": "791d28ddcc94dbec109b09fda46c207412f60b03c219682c6d2ccffa0348ba6a",
+  "formal/data-study/replication/results.csv": "db18d8e47d659520ede6044210acf1e4d0735871ebb728ee3f2cadda3d9c2f58",
+  "formal/paired-ci/summary.csv": "9c33bee17ed492a21efbc4893bded7c74f54e8e67e9f31f22426cde00a3f06e9",
+  "formal/paired-ci/matches.csv": "c8c975443dcff32988613e35da7ea4eceffef969cea08884b858dddda36a3f95",
+  "formal/paired-ci/daily.csv": "6855937acd3f02014f9aa249a2ee2e46bbbff613f9b8a97933b31033924d06b0",
+  "formal/paired-ci/xml-independent-replay.csv": "71e96539c8f7fe603d595abdbdd93dff3181b32d8516c21a8f2be5a4c372d4f6",
+  "submission/audit-cost/results.json": "bd6923c349a534d8943ab24ff42dcfb083a645eab024ea1220751ff1d4639949"
+}

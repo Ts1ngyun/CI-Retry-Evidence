@@ -1,0 +1,11 @@
+# Study selection and chronology
+
+| Frame | Information available at selection | Retained and excluded | Scope |
+|---|---|---|---|
+| Original Teamscale and Playwright windows | Prior exploration included real retries on Playwright day one, which was later a warm-up day. V1 locally recorded the primary pair and margin. | Two ten-day windows, first two dates per window for history. | Observational project-day contrasts. No independent timestamp or preregistration. |
+| Later original-study replication | Date and accessibility criteria; outcomes in the earlier windows already known. | Two further ten-day windows plus a directed ten-day GitLab subset selected by transfer rule. 29 complete observed pipelines, 21 scored. | Same collector, two complete projects and one biased slice. |
+| Temporal extension | Prior initial windows known. Late-period fallback fixed; the two date-gap additions were chosen from the inventory before outcome analysis. | Six tail scoring days and 49 gap scoring days. Derived-path error caused a discarded attempt and a raw-only rerun. | Extends observed dates within existing projects. |
+| Fourth execution-log source | Chromium available in upstream inventory, first July Linux shard for ten dates selected before reading outcomes. | Ten schema probes; missing job IDs prevented the ranking analysis. | Compatibility exclusion with raw-range receipts. |
+| cBioPortal | Five later discovery jobs had paired reports. | 22 historical nightly pairs, with 20 scored jobs, and a separate downstream workflow with 13 usable input jobs. | Retrospective historical validation in one project. XML-only selection program was designed after access to paired data. |
+| Camel | A positive Java 21 archive had already been inspected. | All 19 matching summaries in a single 100-artifact page, including 14 empty. An earlier upload from a repeated workflow fell outside the frame. | Two representations of one test process plus mutable comments, no sampling-based sensitivity estimate. |
+| File-certificate grid and final audit | The initial primary result required 19/19 informative files. | All 3 budgets × 3 pairs, including three exact ties. Final audit added presence and identity fields, cache/backfill costing, history and native-label sensitivities. | Exploratory follow-ups, same 20 jobs. |

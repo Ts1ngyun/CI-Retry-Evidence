@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite the study module and tagged version used. Dataset and software producers should be cited separately."
+type: software
+title: "CI Retry Evidence: Identifying test selection comparisons from archived CI reports"
+authors:
+  - name: "Project Prometheus"
+version: 1.0.0
+date-released: 2026-12-01
+repository-code: "https://github.com/Ts1ngyun/CI-Retry-Evidence"
+url: "https://github.com/Ts1ngyun/CI-Retry-Evidence/releases/tag/v1.0.0"
+license:
+  - MIT
+  - CC-BY-4.0

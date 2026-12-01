@@ -1,0 +1,72 @@
+[
+  {
+    "set": "initial",
+    "days": 40,
+    "margin_per_1000": "0.01",
+    "not_ruled_out": 27,
+    "observed": 3
+  },
+  {
+    "set": "initial",
+    "days": 40,
+    "margin_per_1000": "0.05",
+    "not_ruled_out": 16,
+    "observed": 1
+  },
+  {
+    "set": "initial",
+    "days": 40,
+    "margin_per_1000": "0.1",
+    "not_ruled_out": 12,
+    "observed": 0
+  },
+  {
+    "set": "initial",
+    "days": 40,
+    "margin_per_1000": "0.5",
+    "not_ruled_out": 2,
+    "observed": 0
+  },
+  {
+    "set": "initial",
+    "days": 40,
+    "margin_per_1000": "1",
+    "not_ruled_out": 0,
+    "observed": 0
+  },
+  {
+    "set": "extension",
+    "days": 55,
+    "margin_per_1000": "0.01",
+    "not_ruled_out": 49,
+    "observed": 4
+  },
+  {
+    "set": "extension",
+    "days": 55,
+    "margin_per_1000": "0.05",
+    "not_ruled_out": 35,
+    "observed": 1
+  },
+  {
+    "set": "extension",
+    "days": 55,
+    "margin_per_1000": "0.1",
+    "not_ruled_out": 23,
+    "observed": 0
+  },
+  {
+    "set": "extension",
+    "days": 55,
+    "margin_per_1000": "0.5",
+    "not_ruled_out": 2,
+    "observed": 0
+  },
+  {
+    "set": "extension",
+    "days": 55,
+    "margin_per_1000": "1",
+    "not_ruled_out": 0,
+    "observed": 0
+  }
+]

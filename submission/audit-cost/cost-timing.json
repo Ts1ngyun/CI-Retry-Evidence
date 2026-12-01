@@ -1,0 +1,39 @@
+{
+  "python": "3.12.16",
+  "system": "Darwin",
+  "machine": "arm64",
+  "zlib": "1.2.12",
+  "clock": "process_time_ns",
+  "measured_runs": 11,
+  "warmups": 1,
+  "fields": {
+    "terminal": {
+      "primary_decode_rich_ms": 23.219,
+      "nine_union_decode_rich_ms": 24.003,
+      "producer_incremental_ms": 0,
+      "offline_backfill_ms": 0,
+      "query_read_xml_table_and_validate_metadata_ms": 12.405
+    },
+    "presence": {
+      "primary_decode_rich_ms": 8.367,
+      "nine_union_decode_rich_ms": 9.533,
+      "producer_incremental_ms": 1.398,
+      "offline_backfill_ms": 44.456,
+      "query_read_xml_table_and_validate_metadata_ms": 12.703
+    },
+    "count": {
+      "primary_decode_rich_ms": 8.073,
+      "nine_union_decode_rich_ms": 9.557,
+      "producer_incremental_ms": 1.556,
+      "offline_backfill_ms": 45.925,
+      "query_read_xml_table_and_validate_metadata_ms": 12.439
+    },
+    "indices": {
+      "primary_decode_rich_ms": 0,
+      "nine_union_decode_rich_ms": 0,
+      "producer_incremental_ms": 1.614,
+      "offline_backfill_ms": 46.25,
+      "query_read_xml_table_and_validate_metadata_ms": 12.665
+    }
+  }
+}

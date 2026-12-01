@@ -1,0 +1,68 @@
+[
+  {
+    "name": "late",
+    "project": "cqse-teamscale",
+    "first": "2024-03-26",
+    "last": "2024-03-31",
+    "scored": 6,
+    "offered": 446818,
+    "recoveries": 462,
+    "ever": 40,
+    "terminal": 19,
+    "change_per_1000": 0.046999001830723024,
+    "seven_day_blocks": 0,
+    "moving_week_percentiles": null,
+    "strict": 0,
+    "material": 0,
+    "uncertain": [
+      40,
+      40
+    ]
+  },
+  {
+    "name": "ts-gap",
+    "project": "cqse-teamscale",
+    "first": "2024-02-14",
+    "last": "2024-03-09",
+    "scored": 24,
+    "offered": 2486137,
+    "recoveries": 2024,
+    "ever": 637,
+    "terminal": 54,
+    "change_per_1000": 0.23450035134829658,
+    "seven_day_blocks": 12,
+    "moving_week_percentiles": [
+      0.20685729783045992,
+      0.2714330953134933
+    ],
+    "strict": 4,
+    "material": 0,
+    "uncertain": [
+      637,
+      637
+    ]
+  },
+  {
+    "name": "pw-gap",
+    "project": "microsoft-playwright",
+    "first": "2024-08-14",
+    "last": "2024-09-09",
+    "scored": 25,
+    "offered": 5607324,
+    "recoveries": 528,
+    "ever": 93,
+    "terminal": 63,
+    "change_per_1000": 0.005350145630964075,
+    "seven_day_blocks": 13,
+    "moving_week_percentiles": [
+      0.0034011956903449406,
+      0.009128839317064852
+    ],
+    "strict": 0,
+    "material": 0,
+    "uncertain": [
+      -2134,
+      2320
+    ]
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "count_bytes": 221,
+  "count_gzip_bytes": 108,
+  "jobs": 20,
+  "scenarios": [
+    {
+      "projection": "terminal",
+      "unit": "raw",
+      "queries": 9,
+      "uncached": 95976382,
+      "joint_files": 20,
+      "joint_bytes": 11784195,
+      "complete_backfill": 11784195
+    },
+    {
+      "projection": "terminal",
+      "unit": "gzip",
+      "queries": 9,
+      "uncached": 5287669,
+      "joint_files": 20,
+      "joint_bytes": 649221,
+      "complete_backfill": 649221
+    },
+    {
+      "projection": "job_counts",
+      "unit": "raw",
+      "queries": 9,
+      "uncached": 33270582,
+      "joint_files": 7,
+      "joint_bytes": 4162080,
+      "complete_backfill": 11784195
+    },
+    {
+      "projection": "job_counts",
+      "unit": "gzip",
+      "queries": 9,
+      "uncached": 1866463,
+      "joint_files": 7,
+      "joint_bytes": 233491,
+      "complete_backfill": 649221
+    }
+  ]
+}
