@@ -13,5 +13,3 @@ CI Retry Evidence studies how missing retry outcomes limit comparisons between e
 Run `python3 scripts/verify.py` from this module with Python 3.11 or newer. It checks the signed-contrast arithmetic, archive sufficiency statistics, recovery-cost certificates, block percentiles and constructive examples. The separate raw replay has pinned upstream inputs and additional dependencies.
 
 [Reproducibility](REPRODUCIBILITY.md) · [Data availability](DATA-AVAILABILITY.md) · [Methods and proof](methods/README.md) · [Limitations](LIMITATIONS.md) · [Audit and revisions](AUDIT.md) · [AI and human contributions](AI-CONTRIBUTIONS.md) · [中文说明](README.zh-CN.md) · [Citation metadata](CITATION.cff)
-
-Originally archived as Project Prometheus Phase II. [Original release](https://github.com/Ts1ngyun/Project-Prometheus/releases/tag/phase2-ci-reports-v1.0.0)

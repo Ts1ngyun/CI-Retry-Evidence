@@ -14,9 +14,9 @@ jobs:
         run: python3 scripts/verify.py
       - name: Recheck the fixed-width integer regression
         run: |
-          python3 -m venv "$RUNNER_TEMP/phase2-env"
-          "$RUNNER_TEMP/phase2-env/bin/pip" install --only-binary=:all: numpy==2.3.5
-          "$RUNNER_TEMP/phase2-env/bin/python" submission/core/check_inputs.py
+          python3 -m venv "$RUNNER_TEMP/ci-retry-env"
+          "$RUNNER_TEMP/ci-retry-env/bin/pip" install --only-binary=:all: numpy==2.3.5
+          "$RUNNER_TEMP/ci-retry-env/bin/python" submission/core/check_inputs.py
       - name: Compile the row-indexed upper bound and print its axiom closure
         shell: bash
         run: |

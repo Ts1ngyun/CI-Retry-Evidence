@@ -7,5 +7,3 @@ CI 重试证据研究同一批测试在重试后留下的证据。如果两份�
 在 cBioPortal 的同批 20 个作业上，知道某个作业有无恢复，就足以取得九种查询全部测得的补读量下降。精确计数进一步缩小分差区间。记录恢复行的位置能直接回答这九个查询。对生产者成本、摘要回填和跨查询缓存的比较见方法和复现资料。论文作者、投稿声明和将来的刊物选择由责任人核准。此次是项目科研归档，仅经过内部 AI 审查。
 
 运行 `python3 scripts/verify.py` 可从公开汇总量验证数字。原始测试正文与个人数据留在原始来源。[复现](REPRODUCIBILITY.md) · [获取原件](DATA-AVAILABILITY.md) · [贡献说明](AI-CONTRIBUTIONS.md) · [English](README.md)
-
-本研究原以 Project Prometheus 第二阶段归档。[原始版本](https://github.com/Ts1ngyun/Project-Prometheus/releases/tag/phase2-ci-reports-v1.0.0)

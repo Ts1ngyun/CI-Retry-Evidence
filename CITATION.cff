@@ -3,11 +3,11 @@ message: "Cite the study module and tagged version used. Dataset and software pr
 type: software
 title: "CI Retry Evidence: Identifying test selection comparisons from archived CI reports"
 authors:
-  - name: "Project Prometheus"
-version: 1.0.0
-date-released: 2026-12-01
+  - name: "CI Retry Evidence contributors"
+version: 1.0.1
+date-released: 2026-12-02
 repository-code: "https://github.com/Ts1ngyun/CI-Retry-Evidence"
-url: "https://github.com/Ts1ngyun/CI-Retry-Evidence/releases/tag/v1.0.0"
+url: "https://github.com/Ts1ngyun/CI-Retry-Evidence/releases/tag/v1.0.1"
 license:
   - MIT
   - CC-BY-4.0

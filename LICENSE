@@ -1,11 +1,10 @@
-Project Prometheus licensing
+CI Retry Evidence licensing
 
 Original software, Lean proofs, build scripts and workflows in this distribution
 are supplied under the MIT License (LICENSES/MIT.txt). Original manuscript,
 expository text, figures, educational materials and review summaries are
 supplied under Creative Commons Attribution 4.0 International
-(LICENSES/CC-BY-4.0.txt). Credit Project Prometheus and link to the version
-used. These grants apply to the extent the contributors hold applicable rights.
+(LICENSES/CC-BY-4.0.txt). Retain the supplied attribution notices and link to the study version used. These grants apply to the extent the contributors hold applicable rights.
 
 Quoted statements and bibliographic references retain their original attribution.
 No license to third-party papers or to the Lean toolchain and system fonts is
