@@ -1,0 +1,7 @@
+{"suites":[{"title":"cart.spec.ts","specs":[
+  {"file":"cart.spec.ts","title":"checkout","tests":[{"projectName":"chromium","expectedStatus":"passed","results":[{"retry":0,"status":"failed"}]}]},
+  {"file":"cart.spec.ts","title":"remove","tests":[{"projectName":"chromium","expectedStatus":"passed","results":[{"retry":0,"status":"timedOut"},{"retry":1,"status":"passed"}]}]},
+  {"file":"cart.spec.ts","title":"save","tests":[{"projectName":"chromium","expectedStatus":"passed","results":[{"retry":0,"status":"passed"}]}]},
+  {"file":"cart.spec.ts","title":"restore","tests":[{"projectName":"chromium","expectedStatus":"passed","results":[{"retry":0,"status":"passed"}]}]},
+  {"file":"cart.spec.ts","title":"refresh","tests":[{"projectName":"chromium","expectedStatus":"passed","results":[{"retry":0,"status":"passed"}]}]}
+]}]}

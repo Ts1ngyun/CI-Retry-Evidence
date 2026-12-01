@@ -1,0 +1,43 @@
+{
+  "header_bytes_per_job": 70,
+  "cohort": {
+    "jobs": 20,
+    "free_rows": 7382,
+    "recoveries": 11,
+    "jobs_with_recoveries": 7,
+    "marker_matches": 20,
+    "false_positives": 0,
+    "false_negatives": 0
+  },
+  "packets": {
+    "identity": {
+      "raw_bytes": 1418,
+      "payload_bytes": 18,
+      "zlib6_bytes": 1628,
+      "marker_mode_jobs": 0
+    },
+    "joint": {
+      "raw_bytes": 1407,
+      "payload_bytes": 7,
+      "zlib6_bytes": 1617,
+      "marker_mode_jobs": 0
+    },
+    "verified_identity": {
+      "raw_bytes": 1400,
+      "payload_bytes": 0,
+      "zlib6_bytes": 1610,
+      "marker_mode_jobs": 20
+    },
+    "verified_joint": {
+      "raw_bytes": 1400,
+      "payload_bytes": 0,
+      "zlib6_bytes": 1610,
+      "marker_mode_jobs": 20
+    }
+  },
+  "controls": {
+    "roundtrips": 512,
+    "fallback_roundtrips": 480,
+    "rejected_input_or_framing_changes": 4
+  }
+}

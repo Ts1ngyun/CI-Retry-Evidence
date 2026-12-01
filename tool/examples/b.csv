@@ -1,0 +1,4 @@
+report,context,class,name
+browser,chromium,cart.spec.ts,save
+browser,chromium,cart.spec.ts,restore
+unit,,Inventory,reserve

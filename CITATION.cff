@@ -4,10 +4,10 @@ type: software
 title: "CI Retry Evidence: Identifying test selection comparisons from archived CI reports"
 authors:
   - name: "CI Retry Evidence contributors"
-version: 1.0.1
+version: 2.0.0
 date-released: 2026-12-02
 repository-code: "https://github.com/Ts1ngyun/CI-Retry-Evidence"
-url: "https://github.com/Ts1ngyun/CI-Retry-Evidence/releases/tag/v1.0.1"
+url: "https://github.com/Ts1ngyun/CI-Retry-Evidence/releases/tag/v2.0.0"
 license:
   - MIT
   - CC-BY-4.0

@@ -1,0 +1,3 @@
+# Exact two-sided reversal opportunity
+
+Exploratory follow-up on the same 95 frozen days: the original threshold and the previously reported smaller margins remain unchanged. Partition offered rows into eligible terminal failures T, eligible recovered rows R, and all remaining rows O (including ineligible rows scored at zero). Compute the maximum equal-sided reversal margin over all paired lists at 10%, 25% and 50%, with the registered rounding per batch. Summarize by project and day and compare the old necessary screen. The policies attaining the supremum can depend on the labels; feasible does not predict deployed winners. Seek independent counterexamples and attainment certificates before giving the result a theorem label. Retain all zero opportunities.

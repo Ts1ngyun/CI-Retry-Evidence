@@ -1,0 +1,253 @@
+{
+  "key": [
+    "rate-recent",
+    "rate-hash",
+    "recent-hash"
+  ],
+  "whole_panel_joint_bits": 38,
+  "bases": [
+    {
+      "omitted": [
+        0,
+        0,
+        0
+      ],
+      "bits": 108,
+      "bytes": 18
+    },
+    {
+      "omitted": [
+        0,
+        0,
+        1
+      ],
+      "bits": 106,
+      "bytes": 18
+    },
+    {
+      "omitted": [
+        0,
+        0,
+        2
+      ],
+      "bits": 106,
+      "bytes": 18
+    },
+    {
+      "omitted": [
+        0,
+        1,
+        0
+      ],
+      "bits": 106,
+      "bytes": 18
+    },
+    {
+      "omitted": [
+        0,
+        1,
+        1
+      ],
+      "bits": 104,
+      "bytes": 17
+    },
+    {
+      "omitted": [
+        0,
+        1,
+        2
+      ],
+      "bits": 104,
+      "bytes": 17
+    },
+    {
+      "omitted": [
+        0,
+        2,
+        0
+      ],
+      "bits": 106,
+      "bytes": 18
+    },
+    {
+      "omitted": [
+        0,
+        2,
+        1
+      ],
+      "bits": 104,
+      "bytes": 17
+    },
+    {
+      "omitted": [
+        0,
+        2,
+        2
+      ],
+      "bits": 104,
+      "bytes": 17
+    },
+    {
+      "omitted": [
+        1,
+        0,
+        0
+      ],
+      "bits": 95,
+      "bytes": 16
+    },
+    {
+      "omitted": [
+        1,
+        0,
+        1
+      ],
+      "bits": 93,
+      "bytes": 15
+    },
+    {
+      "omitted": [
+        1,
+        0,
+        2
+      ],
+      "bits": 93,
+      "bytes": 15
+    },
+    {
+      "omitted": [
+        1,
+        1,
+        0
+      ],
+      "bits": 93,
+      "bytes": 15
+    },
+    {
+      "omitted": [
+        1,
+        1,
+        1
+      ],
+      "bits": 91,
+      "bytes": 15
+    },
+    {
+      "omitted": [
+        1,
+        1,
+        2
+      ],
+      "bits": 91,
+      "bytes": 15
+    },
+    {
+      "omitted": [
+        1,
+        2,
+        0
+      ],
+      "bits": 93,
+      "bytes": 15
+    },
+    {
+      "omitted": [
+        1,
+        2,
+        1
+      ],
+      "bits": 91,
+      "bytes": 15
+    },
+    {
+      "omitted": [
+        1,
+        2,
+        2
+      ],
+      "bits": 91,
+      "bytes": 15
+    },
+    {
+      "omitted": [
+        2,
+        0,
+        0
+      ],
+      "bits": 95,
+      "bytes": 16
+    },
+    {
+      "omitted": [
+        2,
+        0,
+        1
+      ],
+      "bits": 93,
+      "bytes": 15
+    },
+    {
+      "omitted": [
+        2,
+        0,
+        2
+      ],
+      "bits": 93,
+      "bytes": 15
+    },
+    {
+      "omitted": [
+        2,
+        1,
+        0
+      ],
+      "bits": 93,
+      "bytes": 15
+    },
+    {
+      "omitted": [
+        2,
+        1,
+        1
+      ],
+      "bits": 91,
+      "bytes": 15
+    },
+    {
+      "omitted": [
+        2,
+        1,
+        2
+      ],
+      "bits": 91,
+      "bytes": 15
+    },
+    {
+      "omitted": [
+        2,
+        2,
+        0
+      ],
+      "bits": 93,
+      "bytes": 15
+    },
+    {
+      "omitted": [
+        2,
+        2,
+        1
+      ],
+      "bits": 91,
+      "bytes": 15
+    },
+    {
+      "omitted": [
+        2,
+        2,
+        2
+      ],
+      "bits": 91,
+      "bytes": 15
+    }
+  ]
+}

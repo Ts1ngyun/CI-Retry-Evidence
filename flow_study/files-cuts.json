@@ -1,0 +1,272 @@
+{
+  "playwright/job_env__env/one": {
+    "left": [
+      4
+    ],
+    "right": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "endpoint": 4,
+    "component": 2,
+    "local": 2,
+    "width": 2,
+    "edges": [
+      [
+        2,
+        0,
+        13,
+        2
+      ]
+    ],
+    "cut_cells": [
+      0
+    ],
+    "cut_batches": [
+      2
+    ]
+  },
+  "playwright/env__job/one": {
+    "left": [
+      4
+    ],
+    "right": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "endpoint": 4,
+    "component": 2,
+    "local": 2,
+    "width": 2,
+    "edges": [
+      [
+        0,
+        0,
+        13,
+        2
+      ]
+    ],
+    "cut_cells": [
+      0
+    ],
+    "cut_batches": [
+      0
+    ]
+  },
+  "playwright/job__env/one": {
+    "left": [
+      4
+    ],
+    "right": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "endpoint": 4,
+    "component": 2,
+    "local": 2,
+    "width": 2,
+    "edges": [
+      [
+        2,
+        0,
+        13,
+        2
+      ]
+    ],
+    "cut_cells": [
+      0
+    ],
+    "cut_batches": [
+      2
+    ]
+  },
+  "playwright_later/job_env__env/one": {
+    "left": [
+      4
+    ],
+    "right": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "endpoint": 4,
+    "component": 2,
+    "local": 2,
+    "width": 2,
+    "edges": [
+      [
+        2,
+        0,
+        8,
+        2
+      ]
+    ],
+    "cut_cells": [
+      0
+    ],
+    "cut_batches": [
+      2
+    ]
+  },
+  "playwright_later/job_env__env/10pct": {
+    "left": [
+      4
+    ],
+    "right": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "endpoint": 4,
+    "component": 2,
+    "local": 2,
+    "width": 2,
+    "edges": [
+      [
+        2,
+        0,
+        8,
+        2
+      ]
+    ],
+    "cut_cells": [
+      0
+    ],
+    "cut_batches": [
+      2
+    ]
+  },
+  "playwright_later/env__job/one": {
+    "left": [
+      4
+    ],
+    "right": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "endpoint": 4,
+    "component": 2,
+    "local": 2,
+    "width": 2,
+    "edges": [
+      [
+        0,
+        0,
+        8,
+        2
+      ]
+    ],
+    "cut_cells": [
+      0
+    ],
+    "cut_batches": [
+      0
+    ]
+  },
+  "playwright_later/env__job/10pct": {
+    "left": [
+      4
+    ],
+    "right": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "endpoint": 4,
+    "component": 2,
+    "local": 2,
+    "width": 2,
+    "edges": [
+      [
+        0,
+        0,
+        8,
+        2
+      ]
+    ],
+    "cut_cells": [
+      0
+    ],
+    "cut_batches": [
+      0
+    ]
+  },
+  "playwright_later/job__env/one": {
+    "left": [
+      4
+    ],
+    "right": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "endpoint": 4,
+    "component": 2,
+    "local": 2,
+    "width": 2,
+    "edges": [
+      [
+        2,
+        0,
+        8,
+        2
+      ]
+    ],
+    "cut_cells": [
+      0
+    ],
+    "cut_batches": [
+      2
+    ]
+  },
+  "playwright_later/job__env/10pct": {
+    "left": [
+      4
+    ],
+    "right": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "endpoint": 4,
+    "component": 2,
+    "local": 2,
+    "width": 2,
+    "edges": [
+      [
+        2,
+        0,
+        8,
+        2
+      ]
+    ],
+    "cut_cells": [
+      0
+    ],
+    "cut_batches": [
+      2
+    ]
+  }
+}

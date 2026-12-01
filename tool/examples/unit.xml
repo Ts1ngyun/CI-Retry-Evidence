@@ -1,0 +1,5 @@
+<testsuite name="Inventory" tests="3">
+  <testcase classname="Inventory" name="reserve"><flakyError/></testcase>
+  <testcase classname="Inventory" name="release"><failure/><rerunFailure/></testcase>
+  <testcase classname="Inventory" name="count"/>
+</testsuite>

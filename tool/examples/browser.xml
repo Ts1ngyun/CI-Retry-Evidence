@@ -1,0 +1,7 @@
+<testsuites><testsuite name="cart.spec.ts" hostname="chromium" tests="5" failures="1">
+  <testcase classname="cart.spec.ts" name="checkout"><failure/></testcase>
+  <testcase classname="cart.spec.ts" name="remove"/>
+  <testcase classname="cart.spec.ts" name="save"/>
+  <testcase classname="cart.spec.ts" name="restore"/>
+  <testcase classname="cart.spec.ts" name="refresh"/>
+</testsuite></testsuites>

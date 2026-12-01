@@ -1,0 +1,317 @@
+{
+  "bits_per_job_summed": {
+    "joint": 35,
+    "identity": 91,
+    "coordinate": 80
+  },
+  "details": [
+    {
+      "job": "233629",
+      "worlds": 311,
+      "states": 4,
+      "answer_index": 3,
+      "joint": 2,
+      "identity": 9,
+      "coordinate": 6
+    },
+    {
+      "job": "233795",
+      "worlds": 50721,
+      "states": 66,
+      "answer_index": 30,
+      "joint": 7,
+      "identity": 16,
+      "coordinate": 16
+    },
+    {
+      "job": "233963",
+      "worlds": 1,
+      "states": 1,
+      "answer_index": 0,
+      "joint": 0,
+      "identity": 0,
+      "coordinate": 0
+    },
+    {
+      "job": "233969",
+      "worlds": 1,
+      "states": 1,
+      "answer_index": 0,
+      "joint": 0,
+      "identity": 0,
+      "coordinate": 0
+    },
+    {
+      "job": "233983",
+      "worlds": 321,
+      "states": 9,
+      "answer_index": 6,
+      "joint": 4,
+      "identity": 9,
+      "coordinate": 8
+    },
+    {
+      "job": "234083",
+      "worlds": 1,
+      "states": 1,
+      "answer_index": 0,
+      "joint": 0,
+      "identity": 0,
+      "coordinate": 0
+    },
+    {
+      "job": "234240",
+      "worlds": 51360,
+      "states": 49,
+      "answer_index": 36,
+      "joint": 6,
+      "identity": 16,
+      "coordinate": 14
+    },
+    {
+      "job": "234321",
+      "worlds": 1,
+      "states": 1,
+      "answer_index": 0,
+      "joint": 0,
+      "identity": 0,
+      "coordinate": 0
+    },
+    {
+      "job": "234437",
+      "worlds": 1,
+      "states": 1,
+      "answer_index": 0,
+      "joint": 0,
+      "identity": 0,
+      "coordinate": 0
+    },
+    {
+      "job": "235284",
+      "worlds": 1,
+      "states": 1,
+      "answer_index": 0,
+      "joint": 0,
+      "identity": 0,
+      "coordinate": 0
+    },
+    {
+      "job": "235319",
+      "worlds": 1,
+      "states": 1,
+      "answer_index": 0,
+      "joint": 0,
+      "identity": 0,
+      "coordinate": 0
+    },
+    {
+      "job": "235339",
+      "worlds": 51681,
+      "states": 56,
+      "answer_index": 37,
+      "joint": 6,
+      "identity": 16,
+      "coordinate": 14
+    },
+    {
+      "job": "235499",
+      "worlds": 1,
+      "states": 1,
+      "answer_index": 0,
+      "joint": 0,
+      "identity": 0,
+      "coordinate": 0
+    },
+    {
+      "job": "236050",
+      "worlds": 321,
+      "states": 11,
+      "answer_index": 7,
+      "joint": 4,
+      "identity": 9,
+      "coordinate": 8
+    },
+    {
+      "job": "236528",
+      "worlds": 1,
+      "states": 1,
+      "answer_index": 0,
+      "joint": 0,
+      "identity": 0,
+      "coordinate": 0
+    },
+    {
+      "job": "236609",
+      "worlds": 1,
+      "states": 1,
+      "answer_index": 0,
+      "joint": 0,
+      "identity": 0,
+      "coordinate": 0
+    },
+    {
+      "job": "236660",
+      "worlds": 1,
+      "states": 1,
+      "answer_index": 0,
+      "joint": 0,
+      "identity": 0,
+      "coordinate": 0
+    },
+    {
+      "job": "236674",
+      "worlds": 1,
+      "states": 1,
+      "answer_index": 0,
+      "joint": 0,
+      "identity": 0,
+      "coordinate": 0
+    },
+    {
+      "job": "236752",
+      "worlds": 51681,
+      "states": 57,
+      "answer_index": 40,
+      "joint": 6,
+      "identity": 16,
+      "coordinate": 14
+    },
+    {
+      "job": "236916",
+      "worlds": 1,
+      "states": 1,
+      "answer_index": 0,
+      "joint": 0,
+      "identity": 0,
+      "coordinate": 0
+    }
+  ],
+  "held_out": [
+    {
+      "query": "10/rate-recent",
+      "count_only": [
+        -3,
+        0
+      ],
+      "two_budgets": [
+        -1,
+        0
+      ],
+      "truth": 0,
+      "exact_jobs": 19,
+      "sign": "undetermined"
+    },
+    {
+      "query": "10/rate-hash",
+      "count_only": [
+        -12,
+        -1
+      ],
+      "two_budgets": [
+        -10,
+        -1
+      ],
+      "truth": -1,
+      "exact_jobs": 13,
+      "sign": "negative"
+    },
+    {
+      "query": "10/recent-hash",
+      "count_only": [
+        -12,
+        1
+      ],
+      "two_budgets": [
+        -10,
+        -1
+      ],
+      "truth": -1,
+      "exact_jobs": 13,
+      "sign": "negative"
+    },
+    {
+      "query": "25/rate-recent",
+      "count_only": [
+        -9,
+        11
+      ],
+      "two_budgets": [
+        -7,
+        9
+      ],
+      "truth": 1,
+      "exact_jobs": 14,
+      "sign": "undetermined"
+    },
+    {
+      "query": "25/rate-hash",
+      "count_only": [
+        -11,
+        10
+      ],
+      "two_budgets": [
+        -9,
+        8
+      ],
+      "truth": 0,
+      "exact_jobs": 13,
+      "sign": "undetermined"
+    },
+    {
+      "query": "25/recent-hash",
+      "count_only": [
+        -12,
+        1
+      ],
+      "two_budgets": [
+        -10,
+        -1
+      ],
+      "truth": -1,
+      "exact_jobs": 13,
+      "sign": "negative"
+    },
+    {
+      "query": "50/rate-recent",
+      "count_only": [
+        -9,
+        11
+      ],
+      "two_budgets": [
+        -9,
+        5
+      ],
+      "truth": 0,
+      "exact_jobs": 14,
+      "sign": "undetermined"
+    },
+    {
+      "query": "50/rate-hash",
+      "count_only": [
+        -10,
+        11
+      ],
+      "two_budgets": [
+        -10,
+        5
+      ],
+      "truth": -1,
+      "exact_jobs": 13,
+      "sign": "undetermined"
+    },
+    {
+      "query": "50/recent-hash",
+      "count_only": [
+        -11,
+        1
+      ],
+      "two_budgets": [
+        -11,
+        0
+      ],
+      "truth": -1,
+      "exact_jobs": 13,
+      "sign": "undetermined"
+    }
+  ]
+}

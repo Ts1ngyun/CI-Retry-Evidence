@@ -1,0 +1,11 @@
+{
+ "identity_payload": 18,
+ "identity_raw": 1418,
+ "identity_zlib6": 1628,
+ "joint_payload": 7,
+ "joint_raw": 1407,
+ "joint_zlib6": 1617,
+ "coordinate_payload": 18,
+ "coordinate_raw": 1418,
+ "coordinate_zlib6": 1628
+}

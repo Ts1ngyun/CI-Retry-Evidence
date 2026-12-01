@@ -1,0 +1,15 @@
+# What can a retry archive certify?
+
+The paper studies finite comparisons among test selections. All releases and results of the original three-project, 95-day study remain available. This extension reuses those windows, adds two independent producer archives with related tests, and retains the original two-sided margin. All results here concern observed or explicitly reconstructed records.
+
+| Question | Finding | Evidence and scope |
+|---|---|---|
+| Could two lists have reversed at a given effect size? | Three summed batch capacities decide exactly. At 0.1 per thousand, 35 of 95 days admitted witnesses; the observed primary pair reversed on none at that margin. The primary threshold was 1 per thousand, with zero opportunities. | [Joint feasibility and proof](reversal/README.md) |
+| Does an exact flow beat simpler methods? | The endpoint bound sometimes overestimates ambiguity after regrouping actual rows. Under one chosen GitLab design it gave 262 versus 112. A per-component bound was exact in all 128 design settings. Two greedy assignments needed rerouting to construct a witness. | [Designs, positive and negative results](flow_study/README.md) |
+| Do counts establish a winner elsewhere? | Across 36 Chromium/WebKit scored builds the primary target yielded no strict reversals. In post hoc WebKit all-expectations replay, the count certified 18/18 primary winners, including tolerated non-passes. The elementary terminal contrast ± recovery count already sufficed for those 18. | [Production windows and outcome semantics](external_validation/README.md) |
+| Which queries survive a compact archive? | Two indistinguishable equal-size exchanges characterize the counts allowing failure of transfer. The 40 versus 95 conditional fixed-code bits did not yield a deployed storage advantage. A verified marker with fallback used zero additional payload in the observed jobs. Fixing skips to zero certified three of nine omitted queries, one from the count alone. | [Model, matched packets and sensitivity](query_archive/README.md) |
+| How would an engineer use this? | The CLI accepts two lists, uses generic JUnit for inventory, and requires explicit evidence to assert attempt outcomes. Real serial-group retry controls exposed wrong verdicts in the earlier prototype. On 20 jobs, recovery positions yielded a positive interval [3,12] with no later rich reads. A width-only order beat width per byte on the count-field main query. | [Commands and benchmarks](tool/README.md) |
+
+The two Lean additions establish integer flow/mask equivalence and balanced batch allocations. The complete row-level attainment theorem has a written proof. The remaining machine-proof obligations include simultaneous cell padding, equitable coloring and assembling the four row masks. The broader data do not provide an estimate of industry-wide reversal prevalence, a deployment trial or a human time-saving measurement.
+
+Internal AI review and actual source retrieval can be reproduced separately. [Reproducibility](REPRODUCIBILITY.md) · [Review](AUDIT.md) · [Contributions](AI-CONTRIBUTIONS.md)

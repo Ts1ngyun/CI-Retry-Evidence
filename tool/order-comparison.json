@@ -1,0 +1,1382 @@
+{
+  "cells": [
+    {
+      "field": "base",
+      "job": "233629",
+      "base": [
+        -2,
+        2
+      ],
+      "opened": [
+        0,
+        2
+      ],
+      "rich_bytes": 602943
+    },
+    {
+      "field": "base",
+      "job": "233795",
+      "base": [
+        -9,
+        9
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 586234
+    },
+    {
+      "field": "base",
+      "job": "233963",
+      "base": [
+        -10,
+        10
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 572809
+    },
+    {
+      "field": "base",
+      "job": "233969",
+      "base": [
+        -13,
+        13
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 572805
+    },
+    {
+      "field": "base",
+      "job": "233983",
+      "base": [
+        -9,
+        9
+      ],
+      "opened": [
+        0,
+        1
+      ],
+      "rich_bytes": 583838
+    },
+    {
+      "field": "base",
+      "job": "234083",
+      "base": [
+        -13,
+        14
+      ],
+      "opened": [
+        1,
+        4
+      ],
+      "rich_bytes": 578795
+    },
+    {
+      "field": "base",
+      "job": "234240",
+      "base": [
+        -13,
+        13
+      ],
+      "opened": [
+        1,
+        4
+      ],
+      "rich_bytes": 593594
+    },
+    {
+      "field": "base",
+      "job": "234321",
+      "base": [
+        -12,
+        12
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 572788
+    },
+    {
+      "field": "base",
+      "job": "234437",
+      "base": [
+        -12,
+        12
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 691627
+    },
+    {
+      "field": "base",
+      "job": "235284",
+      "base": [
+        -12,
+        12
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 574875
+    },
+    {
+      "field": "base",
+      "job": "235319",
+      "base": [
+        -23,
+        23
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 574888
+    },
+    {
+      "field": "base",
+      "job": "235339",
+      "base": [
+        -22,
+        22
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 589023
+    },
+    {
+      "field": "base",
+      "job": "235499",
+      "base": [
+        -22,
+        22
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 574315
+    },
+    {
+      "field": "base",
+      "job": "236050",
+      "base": [
+        -23,
+        23
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 604955
+    },
+    {
+      "field": "base",
+      "job": "236528",
+      "base": [
+        -24,
+        24
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 575975
+    },
+    {
+      "field": "base",
+      "job": "236609",
+      "base": [
+        -25,
+        25
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 575142
+    },
+    {
+      "field": "base",
+      "job": "236660",
+      "base": [
+        -27,
+        27
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 587775
+    },
+    {
+      "field": "base",
+      "job": "236674",
+      "base": [
+        -23,
+        23
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 578030
+    },
+    {
+      "field": "base",
+      "job": "236752",
+      "base": [
+        -23,
+        23
+      ],
+      "opened": [
+        1,
+        1
+      ],
+      "rich_bytes": 601493
+    },
+    {
+      "field": "base",
+      "job": "236916",
+      "base": [
+        -24,
+        24
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 592291
+    },
+    {
+      "field": "presence",
+      "job": "233629",
+      "base": [
+        -2,
+        2
+      ],
+      "opened": [
+        0,
+        2
+      ],
+      "rich_bytes": 602943
+    },
+    {
+      "field": "presence",
+      "job": "233795",
+      "base": [
+        -9,
+        9
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 586234
+    },
+    {
+      "field": "presence",
+      "job": "233963",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 572809
+    },
+    {
+      "field": "presence",
+      "job": "233969",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 572805
+    },
+    {
+      "field": "presence",
+      "job": "233983",
+      "base": [
+        -9,
+        9
+      ],
+      "opened": [
+        0,
+        1
+      ],
+      "rich_bytes": 583838
+    },
+    {
+      "field": "presence",
+      "job": "234083",
+      "base": [
+        1,
+        4
+      ],
+      "opened": [
+        1,
+        4
+      ],
+      "rich_bytes": 578795
+    },
+    {
+      "field": "presence",
+      "job": "234240",
+      "base": [
+        -13,
+        13
+      ],
+      "opened": [
+        1,
+        4
+      ],
+      "rich_bytes": 593594
+    },
+    {
+      "field": "presence",
+      "job": "234321",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 572788
+    },
+    {
+      "field": "presence",
+      "job": "234437",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 691627
+    },
+    {
+      "field": "presence",
+      "job": "235284",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 574875
+    },
+    {
+      "field": "presence",
+      "job": "235319",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 574888
+    },
+    {
+      "field": "presence",
+      "job": "235339",
+      "base": [
+        -22,
+        22
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 589023
+    },
+    {
+      "field": "presence",
+      "job": "235499",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 574315
+    },
+    {
+      "field": "presence",
+      "job": "236050",
+      "base": [
+        -23,
+        23
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 604955
+    },
+    {
+      "field": "presence",
+      "job": "236528",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 575975
+    },
+    {
+      "field": "presence",
+      "job": "236609",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 575142
+    },
+    {
+      "field": "presence",
+      "job": "236660",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 587775
+    },
+    {
+      "field": "presence",
+      "job": "236674",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 578030
+    },
+    {
+      "field": "presence",
+      "job": "236752",
+      "base": [
+        -23,
+        23
+      ],
+      "opened": [
+        1,
+        1
+      ],
+      "rich_bytes": 601493
+    },
+    {
+      "field": "presence",
+      "job": "236916",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 592291
+    },
+    {
+      "field": "count",
+      "job": "233629",
+      "base": [
+        -1,
+        2
+      ],
+      "opened": [
+        0,
+        2
+      ],
+      "rich_bytes": 602943
+    },
+    {
+      "field": "count",
+      "job": "233795",
+      "base": [
+        -2,
+        2
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 586234
+    },
+    {
+      "field": "count",
+      "job": "233963",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 572809
+    },
+    {
+      "field": "count",
+      "job": "233969",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 572805
+    },
+    {
+      "field": "count",
+      "job": "233983",
+      "base": [
+        -1,
+        2
+      ],
+      "opened": [
+        0,
+        1
+      ],
+      "rich_bytes": 583838
+    },
+    {
+      "field": "count",
+      "job": "234083",
+      "base": [
+        1,
+        4
+      ],
+      "opened": [
+        1,
+        4
+      ],
+      "rich_bytes": 578795
+    },
+    {
+      "field": "count",
+      "job": "234240",
+      "base": [
+        -2,
+        5
+      ],
+      "opened": [
+        1,
+        4
+      ],
+      "rich_bytes": 593594
+    },
+    {
+      "field": "count",
+      "job": "234321",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 572788
+    },
+    {
+      "field": "count",
+      "job": "234437",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 691627
+    },
+    {
+      "field": "count",
+      "job": "235284",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 574875
+    },
+    {
+      "field": "count",
+      "job": "235319",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 574888
+    },
+    {
+      "field": "count",
+      "job": "235339",
+      "base": [
+        -2,
+        2
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 589023
+    },
+    {
+      "field": "count",
+      "job": "235499",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 574315
+    },
+    {
+      "field": "count",
+      "job": "236050",
+      "base": [
+        -1,
+        1
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 604955
+    },
+    {
+      "field": "count",
+      "job": "236528",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 575975
+    },
+    {
+      "field": "count",
+      "job": "236609",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 575142
+    },
+    {
+      "field": "count",
+      "job": "236660",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 587775
+    },
+    {
+      "field": "count",
+      "job": "236674",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 578030
+    },
+    {
+      "field": "count",
+      "job": "236752",
+      "base": [
+        -2,
+        2
+      ],
+      "opened": [
+        1,
+        1
+      ],
+      "rich_bytes": 601493
+    },
+    {
+      "field": "count",
+      "job": "236916",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 592291
+    },
+    {
+      "field": "indices",
+      "job": "233629",
+      "base": [
+        0,
+        2
+      ],
+      "opened": [
+        0,
+        2
+      ],
+      "rich_bytes": 602943
+    },
+    {
+      "field": "indices",
+      "job": "233795",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 586234
+    },
+    {
+      "field": "indices",
+      "job": "233963",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 572809
+    },
+    {
+      "field": "indices",
+      "job": "233969",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 572805
+    },
+    {
+      "field": "indices",
+      "job": "233983",
+      "base": [
+        0,
+        1
+      ],
+      "opened": [
+        0,
+        1
+      ],
+      "rich_bytes": 583838
+    },
+    {
+      "field": "indices",
+      "job": "234083",
+      "base": [
+        1,
+        4
+      ],
+      "opened": [
+        1,
+        4
+      ],
+      "rich_bytes": 578795
+    },
+    {
+      "field": "indices",
+      "job": "234240",
+      "base": [
+        1,
+        4
+      ],
+      "opened": [
+        1,
+        4
+      ],
+      "rich_bytes": 593594
+    },
+    {
+      "field": "indices",
+      "job": "234321",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 572788
+    },
+    {
+      "field": "indices",
+      "job": "234437",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 691627
+    },
+    {
+      "field": "indices",
+      "job": "235284",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 574875
+    },
+    {
+      "field": "indices",
+      "job": "235319",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 574888
+    },
+    {
+      "field": "indices",
+      "job": "235339",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 589023
+    },
+    {
+      "field": "indices",
+      "job": "235499",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 574315
+    },
+    {
+      "field": "indices",
+      "job": "236050",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 604955
+    },
+    {
+      "field": "indices",
+      "job": "236528",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 575975
+    },
+    {
+      "field": "indices",
+      "job": "236609",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 575142
+    },
+    {
+      "field": "indices",
+      "job": "236660",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 587775
+    },
+    {
+      "field": "indices",
+      "job": "236674",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 578030
+    },
+    {
+      "field": "indices",
+      "job": "236752",
+      "base": [
+        1,
+        1
+      ],
+      "opened": [
+        1,
+        1
+      ],
+      "rich_bytes": 601493
+    },
+    {
+      "field": "indices",
+      "job": "236916",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 592291
+    },
+    {
+      "field": "opened",
+      "job": "233629",
+      "base": [
+        0,
+        2
+      ],
+      "opened": [
+        0,
+        2
+      ],
+      "rich_bytes": 602943
+    },
+    {
+      "field": "opened",
+      "job": "233795",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 586234
+    },
+    {
+      "field": "opened",
+      "job": "233963",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 572809
+    },
+    {
+      "field": "opened",
+      "job": "233969",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 572805
+    },
+    {
+      "field": "opened",
+      "job": "233983",
+      "base": [
+        0,
+        1
+      ],
+      "opened": [
+        0,
+        1
+      ],
+      "rich_bytes": 583838
+    },
+    {
+      "field": "opened",
+      "job": "234083",
+      "base": [
+        1,
+        4
+      ],
+      "opened": [
+        1,
+        4
+      ],
+      "rich_bytes": 578795
+    },
+    {
+      "field": "opened",
+      "job": "234240",
+      "base": [
+        1,
+        4
+      ],
+      "opened": [
+        1,
+        4
+      ],
+      "rich_bytes": 593594
+    },
+    {
+      "field": "opened",
+      "job": "234321",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 572788
+    },
+    {
+      "field": "opened",
+      "job": "234437",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 691627
+    },
+    {
+      "field": "opened",
+      "job": "235284",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 574875
+    },
+    {
+      "field": "opened",
+      "job": "235319",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 574888
+    },
+    {
+      "field": "opened",
+      "job": "235339",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 589023
+    },
+    {
+      "field": "opened",
+      "job": "235499",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 574315
+    },
+    {
+      "field": "opened",
+      "job": "236050",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 604955
+    },
+    {
+      "field": "opened",
+      "job": "236528",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 575975
+    },
+    {
+      "field": "opened",
+      "job": "236609",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 575142
+    },
+    {
+      "field": "opened",
+      "job": "236660",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 587775
+    },
+    {
+      "field": "opened",
+      "job": "236674",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 578030
+    },
+    {
+      "field": "opened",
+      "job": "236752",
+      "base": [
+        1,
+        1
+      ],
+      "opened": [
+        1,
+        1
+      ],
+      "rich_bytes": 601493
+    },
+    {
+      "field": "opened",
+      "job": "236916",
+      "base": [
+        0,
+        0
+      ],
+      "opened": [
+        0,
+        0
+      ],
+      "rich_bytes": 592291
+    }
+  ],
+  "orders": {
+    "base": {
+      "chronological_id": {
+        "files": 20,
+        "rich_bytes": 11784195
+      },
+      "cheapest": {
+        "files": 20,
+        "rich_bytes": 11784195
+      },
+      "width": {
+        "files": 19,
+        "rich_bytes": 11181252
+      },
+      "width_per_byte": {
+        "files": 19,
+        "rich_bytes": 11181252
+      },
+      "hindsight_bytes": 11181252
+    },
+    "presence": {
+      "chronological_id": {
+        "files": 8,
+        "rich_bytes": 4740875
+      },
+      "cheapest": {
+        "files": 8,
+        "rich_bytes": 4740875
+      },
+      "width": {
+        "files": 6,
+        "rich_bytes": 3559137
+      },
+      "width_per_byte": {
+        "files": 6,
+        "rich_bytes": 3559137
+      },
+      "hindsight_bytes": 3559137
+    },
+    "count": {
+      "chronological_id": {
+        "files": 8,
+        "rich_bytes": 4740875
+      },
+      "cheapest": {
+        "files": 6,
+        "rich_bytes": 3532977
+      },
+      "width": {
+        "files": 5,
+        "rich_bytes": 2973287
+      },
+      "width_per_byte": {
+        "files": 6,
+        "rich_bytes": 3532977
+      },
+      "hindsight_bytes": 2954182
+    },
+    "indices": {
+      "chronological_id": {
+        "files": 0,
+        "rich_bytes": 0
+      },
+      "cheapest": {
+        "files": 0,
+        "rich_bytes": 0
+      },
+      "width": {
+        "files": 0,
+        "rich_bytes": 0
+      },
+      "width_per_byte": {
+        "files": 0,
+        "rich_bytes": 0
+      },
+      "hindsight_bytes": 0
+    }
+  }
+}

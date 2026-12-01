@@ -1,0 +1,12 @@
+family,copies_or_pipelines,width,diagnostic_ms,baseline_ms,trials
+easy,8,32,0.044,0.071,7
+easy,32,128,0.179,0.589,7
+easy,128,512,0.747,7.299,7
+reroute,8,32,0.064,0.082,7
+reroute,32,128,0.43,0.723,7
+reroute,128,512,4.706,9.702,7
+internal,8,40,0.119,0.171,7
+internal,32,160,0.997,1.736,7
+internal,128,640,13.321,25.534,7
+observed_playwright,80,396,3.297,3.633,7
+observed_gitlab_projection,21,112,2.009,2.159,7

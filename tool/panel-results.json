@@ -1,0 +1,96 @@
+{
+  "reports": 20,
+  "rows": 7397,
+  "budget": 1860,
+  "base_format": "junit-terminal",
+  "verified_expected_pass_xml_terminals": 6422,
+  "generic_junit_base_ever": [
+    -342,
+    342
+  ],
+  "ledger_ever_contrast": 3,
+  "resolved_bits_checked": {
+    "terminal": 6422,
+    "ever": 6408
+  },
+  "base_bytes": 1850322,
+  "stages": {
+    "base": {
+      "ever": [
+        -341,
+        342
+      ],
+      "rich_bytes_read": 0,
+      "metadata_bytes": 0,
+      "greedy_certificate": {
+        "verdict": "A",
+        "files": 19,
+        "rich_bytes": 11181252,
+        "ever": [
+          1,
+          12
+        ]
+      }
+    },
+    "presence": {
+      "ever": [
+        -100,
+        105
+      ],
+      "rich_bytes_read": 0,
+      "metadata_bytes": 4792,
+      "greedy_certificate": {
+        "verdict": "A",
+        "files": 6,
+        "rich_bytes": 3559137,
+        "ever": [
+          1,
+          12
+        ]
+      }
+    },
+    "count": {
+      "ever": [
+        -10,
+        20
+      ],
+      "rich_bytes_read": 0,
+      "metadata_bytes": 4716,
+      "greedy_certificate": {
+        "verdict": "A",
+        "files": 6,
+        "rich_bytes": 3532977,
+        "ever": [
+          1,
+          13
+        ]
+      }
+    },
+    "indices": {
+      "ever": [
+        3,
+        12
+      ],
+      "rich_bytes_read": 0,
+      "metadata_bytes": 4771,
+      "greedy_certificate": {
+        "verdict": "A",
+        "files": 0,
+        "rich_bytes": 0,
+        "ever": [
+          3,
+          12
+        ]
+      }
+    },
+    "opened": {
+      "ever": [
+        3,
+        12
+      ],
+      "rich_bytes_read": 11784195,
+      "metadata_bytes": 0
+    }
+  },
+  "opened_unknown_ever": 989
+}

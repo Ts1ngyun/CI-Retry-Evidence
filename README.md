@@ -2,7 +2,13 @@
 
 CI Retry Evidence studies how missing retry outcomes limit comparisons between equal-budget test selections. The package contains a model-specific characterization of the comparison bound for crossing groups, its implementation, a constructive proof, independent finite checks, policy replays and aggregate evidence from production CI archives. The study has undergone internal AI review. It has not received external human peer review or appeared in a scientific journal.
 
-## Three results
+## Reversal opportunities, archive choices and a working CLI
+
+[Current study, proofs and comparisons](STUDY-UPDATE.md) · [Run the CLI](tool/README.md) · [Two additional production builders](external_validation/README.md)
+
+Run `python3 scripts/verify_extensions.py` for the new offline checks with Python 3.11 or newer.
+
+## Original frozen results
 
 - The three-project panel contains 20,265,298 offered instances over 95 project-days. The original short-history replay had eight strict changes of direction between terminal and ever fail-like outcomes. At the prespecified margin, one capture per thousand offered on **both** sides, the actual eligible label counts and budgets ruled out such a reversal on all 95 days. On Playwright, expected-status and native runner outcomes even gave different whole-window winners.
 - A single exact recovery-count partition admits sharp limits on how much an archived comparison can vary. The crossed-group theorem constructs two feasible selections and two completions that attain the maximum flow value. On the five measured windows a simple bound gave the same value.

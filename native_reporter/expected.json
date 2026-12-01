@@ -1,0 +1,38 @@
+{
+  "versions": {
+    "1.59.1": {
+      "test_package_integrity": "sha512-PG6q63nQg5c9rIi4/Z5lR5IVF7yU5MqmKaPOe0HSc0O2cX1fPi96sUQu5j7eo4gKCkB2AnNGoWt7y4/Xx3Kcqg==",
+      "filtered_xml": "default_xml"
+    },
+    "1.65.0": {
+      "test_package_integrity": "sha512-iGURLGuKDLakSEl7Pgfv8h7f+XLT+V861Wfhz0zlEl5nyFuKUopdkFBPKqTllTUp06aOwPuH8iuUEb3yp3MpbQ==",
+      "filtered_xml": "filtered_xml_165"
+    }
+  },
+  "json_results": {
+    "ordinary pass": ["passed", "expected", ["passed"]],
+    "recovered": ["passed", "flaky", ["failed", "passed"]],
+    "persistent": ["passed", "unexpected", ["failed", "failed"]],
+    "tolerated": ["failed", "expected", ["failed"]],
+    "initial unexpected pass": ["failed", "flaky", ["passed", "failed"]]
+  },
+  "default_xml": {
+    "ordinary pass": [],
+    "recovered": [],
+    "persistent": ["failure"],
+    "tolerated": ["properties"],
+    "initial unexpected pass": ["properties"]
+  },
+  "retry_xml": {
+    "ordinary pass": [],
+    "recovered": ["flakyFailure"],
+    "persistent": ["failure", "rerunFailure"],
+    "tolerated": ["properties"],
+    "initial unexpected pass": ["properties"]
+  },
+  "filtered_xml_165": {
+    "recovered": ["flakyFailure"],
+    "persistent": ["failure", "rerunFailure"],
+    "initial unexpected pass": ["properties"]
+  }
+}

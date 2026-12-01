@@ -20,3 +20,7 @@ python3 formal/method/minimax/crossed_study.py --require teamscale --require pla
 ```
 
 The packaged tables cover 40 scored days in five windows, plus one total per window. The default checker verifies that all observed contrasts fall in the published fixed-list intervals and that zero jobs improved the elementary bound. The 1,200 extra small cases use a separate schedule-pair enumerator.
+
+## Current extension
+
+Use Python 3.11+ for offline verification (`python3 scripts/verify_extensions.py`). Reproduce pinned-source replays with Python 3.12 and the packages in `formal/requirements.txt`. Source-level commands and expected files are specified for each [production builder](external_validation/README.md), [opportunity study](reversal/README.md), [flow comparison](flow_study/README.md), [query archive](query_archive/README.md), and [CLI](tool/README.md). For the 95-day opportunity replay, use the statistics route, which populates both ledger and raw temporal inputs under one scratch root. The external replay requires 60 third-party report members. Download using their pinned public receipts and the reader supplied in the external study. CI runs offline aggregate and mathematical checks plus the three Lean modules. The public automated job does not repeatedly transfer private raw inputs. Performance timings have no cross-machine bit-for-bit expectation.

@@ -1,0 +1,14 @@
+{
+  "target": "unexpected",
+  "reports": [
+    {
+      "id": "browser",
+      "base": {"format": "junit-terminal", "path": "browser.xml"},
+      "rich": {"format": "playwright", "path": "browser.json"}
+    },
+    {
+      "id": "unit",
+      "base": {"format": "surefire", "path": "unit.xml"}
+    }
+  ]
+}

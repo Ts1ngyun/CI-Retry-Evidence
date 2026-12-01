@@ -1,0 +1,50 @@
+{
+  "primary": {
+    "Chromium": {
+      "scored_instances": 2040330,
+      "terminal": 0,
+      "recovered": 1487,
+      "unresolved": 0,
+      "comparisons": 162,
+      "strict": 0,
+      "threshold_results": 0,
+      "primary_no_count_unique": 0,
+      "primary_count_unique": 0
+    },
+    "WebKit": {
+      "scored_instances": 1716781,
+      "terminal": 51,
+      "recovered": 176,
+      "unresolved": 0,
+      "comparisons": 162,
+      "strict": 0,
+      "threshold_results": 0,
+      "primary_no_count_unique": 0,
+      "primary_count_unique": 0
+    }
+  },
+  "all_expectations": {
+    "Chromium": {
+      "scored_instances": 2115874,
+      "terminal": 56702,
+      "recovered": 1497,
+      "unresolved": 198,
+      "comparisons": 162,
+      "strict": 0,
+      "threshold_results": 0,
+      "primary_no_count_unique": 0,
+      "primary_count_unique": 0
+    },
+    "WebKit": {
+      "scored_instances": 1834145,
+      "terminal": 99678,
+      "recovered": 179,
+      "unresolved": 0,
+      "comparisons": 162,
+      "strict": 0,
+      "threshold_results": 0,
+      "primary_no_count_unique": 0,
+      "primary_count_unique": 18
+    }
+  }
+}

@@ -12,6 +12,10 @@ jobs:
           persist-credentials: false
       - name: Verify integrity, finite witnesses and empirical aggregates
         run: python3 scripts/verify.py
+      - name: Check new mathematical bounds, certificates, external aggregates and CLI
+        run: python3 scripts/verify_extensions.py
+      - name: Run pinned browser-free native reporter controls
+        run: python3 native_reporter/check.py
       - name: Recheck the fixed-width integer regression
         run: |
           python3 -m venv "$RUNNER_TEMP/ci-retry-env"
@@ -26,4 +30,6 @@ jobs:
           tar --zstd --extract --file "$RUNNER_TEMP/lean.tar.zst" --directory "$RUNNER_TEMP"
           binary="$RUNNER_TEMP/lean-4.19.0-linux/bin/lean"
           test "$("$binary" --githash)" = "6caaee842e9495688c1567e78c0e68dbb96942aa"
-          "$binary" methods/CrossingModel.lean
+          "$binary" -o "$RUNNER_TEMP/CrossingModel.olean" methods/CrossingModel.lean
+          LEAN_PATH="$RUNNER_TEMP" "$binary" flow_study/FlowBridge.lean
+          "$binary" flow_study/BatchAttainment.lean

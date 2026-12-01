@@ -1,0 +1,373 @@
+{
+  "playwright/job_env__env/one": {
+    "left": [
+      4,
+      2
+    ],
+    "right": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "endpoint": 6,
+    "component": 4,
+    "local": 4,
+    "width": 4,
+    "edges": [
+      [
+        2,
+        0,
+        2474,
+        2
+      ],
+      [
+        17,
+        1,
+        464,
+        2
+      ]
+    ],
+    "cut_cells": [
+      0
+    ],
+    "cut_batches": [
+      2
+    ]
+  },
+  "playwright/env__job/one": {
+    "left": [
+      4,
+      2
+    ],
+    "right": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "endpoint": 6,
+    "component": 4,
+    "local": 4,
+    "width": 4,
+    "edges": [
+      [
+        9,
+        0,
+        476,
+        2
+      ],
+      [
+        29,
+        1,
+        464,
+        2
+      ]
+    ],
+    "cut_cells": [
+      0
+    ],
+    "cut_batches": [
+      9
+    ]
+  },
+  "playwright/job__env/one": {
+    "left": [
+      4,
+      2
+    ],
+    "right": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "endpoint": 6,
+    "component": 4,
+    "local": 4,
+    "width": 4,
+    "edges": [
+      [
+        1,
+        0,
+        2474,
+        2
+      ],
+      [
+        11,
+        1,
+        464,
+        2
+      ]
+    ],
+    "cut_cells": [
+      0
+    ],
+    "cut_batches": [
+      1
+    ]
+  },
+  "playwright_later/job_env__env/one": {
+    "left": [
+      4
+    ],
+    "right": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "endpoint": 4,
+    "component": 2,
+    "local": 2,
+    "width": 2,
+    "edges": [
+      [
+        13,
+        0,
+        2513,
+        2
+      ]
+    ],
+    "cut_cells": [
+      0
+    ],
+    "cut_batches": [
+      13
+    ]
+  },
+  "playwright_later/env__job/one": {
+    "left": [
+      4
+    ],
+    "right": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "endpoint": 4,
+    "component": 2,
+    "local": 2,
+    "width": 2,
+    "edges": [
+      [
+        8,
+        0,
+        1092,
+        2
+      ]
+    ],
+    "cut_cells": [
+      0
+    ],
+    "cut_batches": [
+      8
+    ]
+  },
+  "playwright_later/job__env/one": {
+    "left": [
+      4
+    ],
+    "right": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "endpoint": 4,
+    "component": 2,
+    "local": 2,
+    "width": 2,
+    "edges": [
+      [
+        8,
+        0,
+        2513,
+        2
+      ]
+    ],
+    "cut_cells": [
+      0
+    ],
+    "cut_batches": [
+      8
+    ]
+  },
+  "gitlab_projection/env__job/one": {
+    "left": [
+      2,
+      2,
+      4
+    ],
+    "right": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "endpoint": 8,
+    "component": 4,
+    "local": 4,
+    "width": 4,
+    "edges": [
+      [
+        1,
+        0,
+        226,
+        2
+      ],
+      [
+        1,
+        1,
+        163,
+        0
+      ],
+      [
+        7,
+        2,
+        1624,
+        2
+      ]
+    ],
+    "cut_cells": [
+      0,
+      1,
+      2
+    ],
+    "cut_batches": [
+      1,
+      7
+    ]
+  }
+}

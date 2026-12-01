@@ -1,0 +1,14 @@
+{
+  "identity": {
+    "median_cpu_ms": 0.052,
+    "peak_python_allocated_bytes": 4756
+  },
+  "direct": {
+    "median_cpu_ms": 0.029,
+    "peak_python_allocated_bytes": 3612
+  },
+  "joint": {
+    "median_cpu_ms": 0.933,
+    "peak_python_allocated_bytes": 37198
+  }
+}

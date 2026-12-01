@@ -1,0 +1,4 @@
+report,context,class,name
+browser,chromium,cart.spec.ts,checkout
+browser,chromium,cart.spec.ts,remove
+unit,,Inventory,reserve
